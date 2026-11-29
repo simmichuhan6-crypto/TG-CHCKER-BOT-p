@@ -8,7 +8,7 @@ from database import get_db_connection
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 # CONFIGURATION
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-ADMIN_ID = 8662263918
+ADMIN_ID = 8794716905
 
 router = Router()
 
