@@ -9,7 +9,7 @@ from database import get_db_connection
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 # CONFIGURATION
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-ADMIN_ID = 8662263918
+ADMIN_ID = 8794716905
 
 # Edit the live counter at most once every N seconds (no flood)
 UPDATE_INTERVAL = 10
