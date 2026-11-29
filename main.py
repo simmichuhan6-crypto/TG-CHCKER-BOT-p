@@ -516,11 +516,11 @@ async def _get_profile_caption(user) -> str:
         ul = f'<a href="https://t.me/{html.escape(user.username)}">{name}</a>'
     else:
         ul = f'<a href="tg://user?id={user.id}">{name}</a>'
-    dl = '<a href="https://t.me/CARELESS">🜲 CARELESS </a>'
+    dl = '<a href="https://t.me/CVVXCARELESS">🜲 CARELESS </a>'
     phone = f'<tg-emoji emoji-id="{EMOJI_PHONE}">📱</tg-emoji>'
     plate = f'<tg-emoji emoji-id="{EMOJI_PLATE}">🍽</tg-emoji>'
     return (
-        f'{_b(f"{_lnk("[⌭]")} 𝗪𝗲𝗹𝗰𝗼𝗺𝗲 𝘁𝗼 [𝙕𝙀𝙍𝙊]  𝕏 𝘾𝙃𝙆 {plate}")}\n'
+        f'{_b(f"{_lnk("[⌭]")} 𝗪𝗲𝗹𝗰𝗼𝗺𝗲 𝘁𝗼 [CARELESS]  𝕏 𝘾𝙃𝙆 {plate}")}\n'
         f"\n"
         f'{_b(f"{_lnk("⬢")} Usᴇʀ ➵ {ul}")}\n'
         f'{_b(f"{_lnk("⬡")} Usᴇʀ ID ➵ <code>{user.id}</code>")}\n'
