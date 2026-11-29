@@ -15,7 +15,7 @@ router = Router()
 EMOJI_OK_ID = "4958610528588008305"   # ✅
 BTN_CLOSE_EMOJI_ID = "5454350746407419714"  # animated close emoji
 
-DEV_LINK = "https://t.me/broken_wiz"
+DEV_LINK = "https://t.me/CVVXCARELESS"
 
 
 def _lnk(symbol: str) -> str:
