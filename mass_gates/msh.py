@@ -124,9 +124,9 @@ def _display(value, default: str = "N/A") -> str:
     text = str(value).strip()
     return text or default
 
-HIT_LOG_GROUP_ID       = -1004446787922
+HIT_LOG_GROUP_ID       = -1005842947914
 EXTRA_FORWARD_GROUP_ID = -1004450921715  # 👈 APNA NAYA GROUP ID YAHAN DAALO
-BOT = "https://t.me/Chk_peak_power_bot"
+BOT = "https://t.me/ZENITH_X_CHK_BOT"
 
 BUTTON_LOCK_SECONDS = 30
 
@@ -843,10 +843,10 @@ async def send_hit_log_to_group(bot: Bot, response_msg, user_obj, plan_name, pro
     safe_plan       = html_escape(str(plan_name))
 
     caption = (
-        f"<b><a href='https://t.me/Prince_Xtremee'>[  ɧ ι 𝛕  ]</a></b> <b>➵ ᏟꮋꭺꭱƦᏽꭼꭰ</b> <tg-emoji emoji-id=\"{get_next_charged_emoji_id()}\">💎</tg-emoji>\n"
+        f"<b><a href='https://t.me/CVVXCARELESS>[  ɧ ι 𝛕  ]</a></b> <b>➵ ᏟꮋꭺꭱƦᏽꭼꭰ</b> <tg-emoji emoji-id=\"{get_next_charged_emoji_id()}\">💎</tg-emoji>\n"
         f"<b>Gᴀᴛᴇ ➵</b> <b>{gateway_display}</b>\n"
-        f"<b><a href='https://t.me/Prince_Xtremee'>⬡</a> Rᴀᴡ ➵</b> <code>{safe_response}</code> <tg-emoji emoji-id=\"5801044672658805468\">✨</tg-emoji>\n"
-        f"<b><a href='https://t.me/Prince_Xtremee'>⬡</a> ➵</b> <b>{user_link}</b> {plan_badge(safe_plan)}"
+        f"<b><a href='https://t.me/CVVXCARELESS'>⬡</a> Rᴀᴡ ➵</b> <code>{safe_response}</code> <tg-emoji emoji-id=\"5801044672658805468\">✨</tg-emoji>\n"
+        f"<b><a href='https://t.me/CVVXCARELESS'>⬡</a> ➵</b> <b>{user_link}</b> {plan_badge(safe_plan)}"
     )
     
     reply_markup = InlineKeyboardMarkup(inline_keyboard=[
