@@ -20,9 +20,9 @@ except ImportError:
 # restricted to the owner. Keep in sync with main.py ADMIN_IDS.
 
 # Clickable bullet link (Telegram channel/username)
-BULLET_LINK = '<a href="https://t.me/Prince_Xtremee">⌬</a>'
+BULLET_LINK = '<a href="https://t.me/CVVXCARELESS">⌬</a>'
 
-OWNER_IDS: set = {8662263918}
+OWNER_IDS: set = {8794716905}
 
 router = Router()
 
