@@ -13,7 +13,7 @@ DB_PATH = Path(
     os.environ.get("SQLITE_DB_PATH") or Path(__file__).resolve().parent / "data" / "wiz.sqlite3"
 ).expanduser().resolve()
 
-OWNER_IDS = {8662263918}
+OWNER_IDS = {8794716905}
 
 
 def is_owner_user(user_id) -> bool:
