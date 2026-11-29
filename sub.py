@@ -24,8 +24,8 @@ from database import get_db_connection, _premium_cache, _premium_cache_ttl, get_
 
 ADMIN_ID       = 8794716905
 ADMIN_IDS      = {ADMIN_ID, 6312292285}
-LOG_CHANNEL_ID = -1004446787922
-BOT_LINK       = "https://t.me/Chk_peak_power_bot"
+LOG_CHANNEL_ID = -1005842947914
+BOT_LINK       = "https://t.me/ZENITH_X_CHK_BOT"
 
 
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
