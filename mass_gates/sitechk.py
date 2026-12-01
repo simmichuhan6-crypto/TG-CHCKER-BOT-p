@@ -19,7 +19,8 @@ from aiogram.types import FSInputFile
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 # ADD YOUR TELEGRAM ID HERE
-ADMIN_IDS = [8662263918]
+ADMIN_IDS = [8794716905]
+             
 
 # Test card to verify site functionality
 TEST_CARD = "4000223372377978|05|29|651"
