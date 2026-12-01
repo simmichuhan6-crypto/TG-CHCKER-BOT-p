@@ -1,42 +1,108 @@
-https://checkout.pci.shopifyinc.com
-https://veloorange.com
-https://slowlywarmco.com
-https://132461-96.myshopify.com
-https://socialsoapdelight.myshopify.com
-https://shopshiftathleisurewear.com
-https://chasing-foxes-store.myshopify.com
-https://chaipruckmekara.com
-https://designsbyaymara.myshopify.com
-https://everydaylearnandplay.com
-https://miller-bros-paint.myshopify.com
-https://shop.frugalcouponliving.com
-https://boujeebloomdesignco.myshopify.com
-https://kyoku-knives.myshopify.com
-https://refinished-bathtub-mat.myshopify.com
-https://bethanyjoyart.com
-https://daily-stoic-prints.myshopify.com
-https://smrtft.com
-https://witch-way-magazine.myshopify.com
-https://curlsmith.com
-https://le-mini-macaron-2.myshopify.com
-https://scopearound.com
-https://shop.app
-https://nmtcb.myshopify.com
-https://iceandy.myshopify.com
-https://deloasquiltshop.com
-https://makeurownbag.com
-https://beastro.myshopify.com
-https://vyoletshop.com
-https://labyrinthos.co
-https://store.mtjoyband.com
-https://trycloudy.com
-https://brunekitchen.com
-https://southern-anchor-ky.myshopify.com
-https://dbs838.myshopify.com
-https://bryson-city-outdoors.myshopify.com
-https://mooala.com
-https://daymondjohn.myshopify.com
-https://curlsmith.myshopify.com
-https://littlebabyrorycrafts.com
-https://shopify.com
-https://api.ipify.org
+https://mylovechains.com | $2.41 | CARD_DECLINED
+https://store.pieholemarketing.com | $0.25 | CARD_DECLINED
+https://tidesmit.com | $0.01 | CARD_DECLINED
+https://artfulpagesart.myshopify.com | $10.68 | CARD_DECLINED
+https://asmlstore.com | $1.39 | CARD_DECLINED
+https://aspell4u.com | $0.94 | CARD_DECLINED
+https://aspenessence.com | $0.98 | CARD_DECLINED
+https://ayu3kg-vm.myshopify.com | $1.00 | CARD_DECLINED
+https://barebonescollectives.com | $2.30 | CARD_DECLINED
+https://bb1kua-wr.myshopify.com | $8.24 | CARD_DECLINED
+https://blushriverdesign.com | $1.00 | CARD_DECLINED
+https://bobbiegoods.com | $0.98 | CARD_DECLINED
+https://bombereyewear.com | $0.98 | CARD_DECLINED
+https://brightbatdesign.com | $1.00 | CARD_DECLINED
+https://brookssundaraauthor.com | $1.11 | CARD_DECLINED
+https://buybethanyadamsbooks.com | $4.99 | CARD_DECLINED
+https://cakecraftory.store | $1.95 | CARD_DECLINED
+https://captcancomics.ca | $3.30 | CARD_DECLINED
+https://carcollectibles.myshopify.com | $0.20 | CARD_DECLINED
+https://carlywintercozymysteries.com | $0.99 | CARD_DECLINED
+https://cart.wearewild.com | $2.38 | CARD_DECLINED
+https://cekuroo.myshopify.com | $2.35 | CARD_DECLINED
+https://chagrinvalleysoapandsalve.com | $1.18 | CARD_DECLINED
+https://cheapcentury.com | $1.00 | CARD_DECLINED
+https://cheaptotes.com | $1.34 | CARD_DECLINED
+https://chibishe.store | $2.00 | CARD_DECLINED
+https://cindygundersonaudio.com | $1.17 | CARD_DECLINED
+https://collegiateconcierge.org | $2.25 | CARD_DECLINED
+https://craftncareco.com | $4.99 | CARD_DECLINED
+https://createthatincome.com | $4.99 | CARD_DECLINED
+https://creationsbyjordynco.com | $2.30 | CARD_DECLINED
+https://creativelightsdesign.com | $1.90 | CARD_DECLINED
+https://crzycybr.com | $1.00 | CARD_DECLINED
+https://dailydoseofdiyshop.com | $1.16 | CARD_DECLINED
+https://diaryofaquiltershop.com | $1.74 | CARD_DECLINED
+https://dmoneylegacy.com | $1.15 | CARD_DECLINED
+https://evelynlatrice.com | $2.32 | CARD_DECLINED
+https://fridaypatterncompany.com | $2.00 | CARD_DECLINED
+https://gabbys-corner-3.myshopify.com | $4.97 | CARD_DECLINED
+https://godandfamo.us | $0.75 | CARD_DECLINED
+https://h0d1wp-7e.myshopify.com | $1.00 | CARD_DECLINED
+https://happyheartboutique.com | $1.95 | CARD_DECLINED
+https://heatpressnation.com | $1.62 | CARD_DECLINED
+https://houseofstylesbtq.com | $0.01 | CARD_DECLINED
+https://houseofswarm.com | $1.16 | CARD_DECLINED
+https://imaginetonaventure.fr | $1.00 | CARD_DECLINED
+https://iterra.org.ua | $1.50 | CARD_DECLINED
+https://james-divine-llc.myshopify.com | $1.00 | CARD_DECLINED
+https://janinedesign.com | $1.50 | CARD_DECLINED
+https://jazznjaycreations.com | $2.00 | CARD_DECLINED
+https://jcluxecompany.org | $3.99 | CARD_DECLINED
+https://jenawdesigns.com | $4.53 | CARD_DECLINED
+https://junebentleydesigns.com | $0.48 | CARD_DECLINED
+https://justsomesimplethings.com | $5.90 | CARD_DECLINED
+https://kidzmatterstore.com | $2.00 | CARD_DECLINED
+https://kingchoosey.com | $1.16 | CARD_DECLINED
+https://kreativekustomthingz.com | $2.50 | CARD_DECLINED
+https://learningtoolsforequestrians.com | $1.68 | CARD_DECLINED
+https://littlelearnersstudio.shop | $0.99 | CARD_DECLINED
+https://magnoliamoonart.com | $1.16 | CARD_DECLINED
+https://makeurownbag.com | $1.95 | CARD_DECLINED
+https://scribblsheets.com | $1.82 | CARD_DECLINED
+https://shop.icuadvantage.com | $2.00 | CARD_DECLINED
+https://shop.lindsaybraman.com | $1.99 | CARD_DECLINED
+https://shop.mommoneymap.com | $0.99 | CARD_DECLINED
+https://shop.myboredtoddler.com | $1.00 | CARD_DECLINED
+https://shop.ourhomemadeeasy.com | $2.00 | CARD_DECLINED
+https://shop.sawyerbennett.com | $1.13 | CARD_DECLINED
+https://shop.svgnation.com | $12.00 | CARD_DECLINED
+https://shop.thebudgetmom.com | $2.35 | CARD_DECLINED
+https://shopcreatorsupplyco.myshopify.com | $1.99 | CARD_DECLINED
+https://shopsouthernsassboutique.com | $5.00 | CARD_DECLINED
+https://solylunabookshop.com | $20.00 | CARD_DECLINED
+https://store.freezetag.com | $1.00 | CARD_DECLINED
+https://store.illustratedministry.com | $3.31 | CARD_DECLINED
+https://store.jonathan-yanez.com | $2.99 | CARD_DECLINED
+https://store.rachelhannaauthor.com | $1.15 | CARD_DECLINED
+https://store.recordingbusiness.com | $1.25 | CARD_DECLINED
+https://store.thesymbolicworld.com | $2.31 | CARD_DECLINED
+https://stylnn.com | $1.00 | CARD_DECLINED
+https://suavecito.com | $0.98 | CARD_DECLINED
+https://susushop2.com | $1.00 | CARD_DECLINED
+https://teeccino.com | $3.50 | CARD_DECLINED
+https://the-glow-mgmt.myshopify.com | $1.16 | CARD_DECLINED
+https://the-saint-luminus-shop.myshopify.com | $2.46 | CARD_DECLINED
+https://theawkwardstore.com | $2.23 | CARD_DECLINED
+https://thebookdigitalstore.com | $0.99 | CARD_DECLINED
+https://thehappinessplanner.com | $1.99 | CARD_DECLINED
+https://thejamesmethod.com | $1.38 | CARD_DECLINED
+https://themagesemporium.com | $2.99 | CARD_DECLINED
+https://themoonmanual.com | $2.99 | CARD_DECLINED
+https://theprettyplugdesigns.com | $1.00 | CARD_DECLINED
+https://thequietgrove.shop | $1.99 | CARD_DECLINED
+https://thetinytalepress.com | $2.00 | CARD_DECLINED
+https://thewhistlingkettle.com | $0.75 | CARD_DECLINED
+https://tmcromer.shop | $2.99 | CARD_DECLINED
+https://toysandbeats.com | $1.69 | CARD_DECLINED
+https://tuli-lodge.shop | $1.82 | CARD_DECLINED
+https://velvetmadestudio.com | $1.00 | CARD_DECLINED
+https://verilyschoolhouse.com | $2.24 | CARD_DECLINED
+https://vivaloslibros.com | $12.99 | CARD_DECLINED
+https://warhorseandwillow.myshopify.com | $6.40 | CARD_DECLINED
+https://whisperedechos.store | $2.99 | CARD_DECLINED
+https://winkwell.com | $4.99 | CARD_DECLINED
+https://wolvesandwillows.com | $18.99 | CARD_DECLINED
+https://worderella.com | $0.90 | CARD_DECLINED
+https://yeeyee.com | $1.16 | CARD_DECLINED
+https://yotasks.com | $1.99 | CARD_DECLINED
