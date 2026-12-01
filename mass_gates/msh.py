@@ -924,12 +924,12 @@ async def send_approved_msg_to_user(
     )
 
     caption = (
-        f'<b><a href="https://t.me/broken_wiz">[⌭]</a> Sᴛᴀᴛᴜs ➵ {final_status}</b>\n'
+        f'<b><a href="https://t.me/CVVXCARELESS">[⌭]</a> Sᴛᴀᴛᴜs ➵ {final_status}</b>\n'
         f'<tg-emoji emoji-id="5920055227133725805">💳</tg-emoji>\n'
         f'⤷ <code>{html_escape(cc_formatted)}</code>\n'
         f"━━━━━━━━━━━\n"
-        f'<b><a href="https://t.me/broken_wiz">⬢</a> Gᴀᴛᴇ ➵ {gateway_display} {api_price} {html_escape(str(currency))}</b>\n'
-        f'<b><a href="https://t.me/broken_wiz">⬡</a> Rᴀᴡ ➵ {safe_response}</b>\n'
+        f'<b><a href="https://t.me/CVVXCARELESS">⬢</a> Gᴀᴛᴇ ➵ {gateway_display} {api_price} {html_escape(str(currency))}</b>\n'
+        f'<b><a href="https://t.me/CVVXCARELESS">⬡</a> Rᴀᴡ ➵ {safe_response}</b>\n'
         f"━━━━━━━━━━━\n"
         f"<b>Tʏᴘᴇ ➵</b> <code>[ {bin_type} ]</code>\n"
         f"<b>Iɴꜰᴏ ➵</b> <code>{bin_scheme} - {bin_bank} - {bin_country}</code>\n"
@@ -979,7 +979,7 @@ async def send_charged_msg_to_user(
     )
 
     caption = (
-        f'<b><a href="https://t.me/broken_wiz">[⌭]</a> Sᴛᴀᴛᴜs ➵ {final_status}</b>\n'
+        f'<b><a href="https://t.me/CVVXCARELESS">[⌭]</a> Sᴛᴀᴛᴜs ➵ {final_status}</b>\n'
         f'<tg-emoji emoji-id="5920055227133725805">💳</tg-emoji>\n'
         f'⤷ <code>{html_escape(cc_formatted)}</code>\n'
         f"━━━━━━━━━━━\n"
@@ -1137,10 +1137,10 @@ async def update_progress_message(bot: Bot, session_id):
         proxy_info = f"\n<b>𝐏𝐫𝐨𝐱𝐢𝐞𝐬 ➺</b> <code>{stats['active']}/{stats['total_proxies']} active</code>"
 
     text = (
-        f"<a href='https://t.me/broken_wiz'>[᯼]</a> <b>Gᴀᴛᴇ ➺</b> <b>Sʜᴏᴘɪғʏ | Mass</b>\n"
+        f"<a href='https://t.me/CVVXCARELESS'>[᯼]</a> <b>Gᴀᴛᴇ ➺</b> <b>Sʜᴏᴘɪғʏ | Mass</b>\n"
         f"━━━━━━━━━━━━━━\n"
-        f"      <a href='https://t.me/broken_wiz'>[◈]</a> <b>Sᴛᴀᴛᴜs ➺</b> {status_text} {status_icon}\n"
-        f"      <a href='https://t.me/broken_wiz'>[ᱯ]</a> <b>Sᴇssɪᴏɴ ID ➺</b> <code>{session_id}</code>\n"
+        f"      <a href='https://t.me/CVVXCARELESS'>[◈]</a> <b>Sᴛᴀᴛᴜs ➺</b> {status_text} {status_icon}\n"
+        f"      <a href='https://t.me/CVVXCARELESS'>[ᱯ]</a> <b>Sᴇssɪᴏɴ ID ➺</b> <code>{session_id}</code>\n"
         f"━━━━━━━━━━━━━━\n"
         f"<b>Cʜᴇᴄᴋᴇᴅ ➺</b> <code>「 {session['checked']}/{session['total']} 」</code>\n"        
         f"♘ <b>ᎪꮲꮲꭱƦꮎꮩꭼꭰ ➺</b> <b>{session['approved']} </b><tg-emoji emoji-id=\"{CUSTOM_APPROVED_EMOJI_ID}\">✅</tg-emoji>\n"
@@ -1768,10 +1768,10 @@ async def process_mass_check_background(
     )
 
     initial_text = (
-        f"<a href='https://t.me/Prince_Xtremee'>[᯼]</a> <b>Gᴀᴛᴇ ➺</b> <b>Sʜᴏᴘɪғʏ | Mass</b>\n"
+        f"<a href='https://t.me/CVVXCARELESS'>[᯼]</a> <b>Gᴀᴛᴇ ➺</b> <b>Sʜᴏᴘɪғʏ | Mass</b>\n"
         f"━━━━━━━━━━━━━━\n"
-        f"      <a href='https://t.me/Prince_Xtremee'>[◈]</a> <b>Sᴛᴀᴛᴜs ➺</b> Cʜᴇᴄᴋɪɴɢ… <tg-emoji emoji-id=\"6253754970349243649\">✨</tg-emoji>\n"
-        f"      <a href='https://t.me/Prince_Xtremee'>[ᱯ]</a> <b>Sᴇssɪᴏɴ ID ➺</b> <code>{session_id}</code>\n"
+        f"      <a href='https://t.me/CVVXCARELESS'>[◈]</a> <b>Sᴛᴀᴛᴜs ➺</b> Cʜᴇᴄᴋɪɴɢ… <tg-emoji emoji-id=\"6253754970349243649\">✨</tg-emoji>\n"
+        f"      <a href='https://t.me/CVVXCARELESS'>[ᱯ]</a> <b>Sᴇssɪᴏɴ ID ➺</b> <code>{session_id}</code>\n"
         f"━━━━━━━━━━━━━━\n"
         f"<b>Cʜᴇᴄᴋᴇᴅ ➺</b> <code>「 0/{total_cards} 」</code>\n"        
         f"♘ <b>ᎪꮲꮲꭱƦꮎꮩꭼꭰ ➺</b> <b>0</b> <tg-emoji emoji-id=\"{CUSTOM_APPROVED_EMOJI_ID}\">✅</tg-emoji>\n"
@@ -1779,7 +1779,7 @@ async def process_mass_check_background(
         f"<b>Dᴇᴄʟɪɴᴇᴅ ➺</b> <b>0</b> <tg-emoji emoji-id=\"{CUSTOM_DECLINED_EMOJI_ID}\">❌</tg-emoji>\n"        
         f"<b>Eʀʀᴏʀ ➺</b> <b>0</b> <tg-emoji emoji-id=\"6255910249362885846\">⚠️</tg-emoji>\n"
         f"<b>Eʟᴀᴘsᴇᴅ ➺</b> <b>0s</b> <tg-emoji emoji-id=\"5258419835922030550\">🕔</tg-emoji>\n"
-        f"<b>Dᴇᴠ ➺</b> <a href='https://t.me/Prince_Xtremee'>🜲 𝚸 𝐑 𐎂 𝚴 𝐂 𝐄</a> <tg-emoji emoji-id=\"5260681660189408650\">🏆</tg-emoji> <tg-emoji emoji-id=\"5429495925284296642\">🚬</tg-emoji>"
+        f"<b>Dᴇᴠ ➺</b> <a href='https://t.me/CVVXCARELESS'>🜲 CARELESS</a> <tg-emoji emoji-id=\"5260681660189408650\">🏆</tg-emoji> <tg-emoji emoji-id=\"5429495925284296642\">🚬</tg-emoji>"
     )
 
     initial_buttons = get_result_buttons(session_id, is_running=True)
