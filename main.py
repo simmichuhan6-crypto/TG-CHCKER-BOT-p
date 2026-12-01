@@ -483,7 +483,7 @@ for _alias, _key in _PLAN_ALIASES.items():
 
 def _lnk(symbol: str) -> str:
     """Wrap a decorative symbol so it opens the dev channel when tapped."""
-    return f'<a href="https://t.me/broken_wiz">{symbol}</a>'
+    return f'<a href="https://t.me/CVVXCARELESS">{symbol}</a>'
 
 
 def _b(text: str) -> str:
