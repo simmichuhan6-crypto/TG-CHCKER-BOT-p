@@ -124,7 +124,7 @@ def _display(value, default: str = "N/A") -> str:
     text = str(value).strip()
     return text or default
 
-HIT_LOG_GROUP_ID       = -1005842947914
+HIT_LOG_GROUP_ID       = -1005678754602
 EXTRA_FORWARD_GROUP_ID = -1005671405597   # 👈 APNA NAYA GROUP ID YAHAN DAALO
 BOT = "https://t.me/ZENITH_X_CHK_BOT"
 
